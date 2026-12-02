@@ -1,167 +1,66 @@
-<p align="center">
-  <img src="https://github.com/Jaypsmall/Jaypsmall/blob/main/assets/IMG-20261030-WA0001.jpg" alt="Mi Stack" width="100%">
+
+<div align="center">
+
+<tr>
+
+<td align="center" width="100%" style="background:#030B12; border:2px solid #6840B8; padding:0px;">
+  <img src="https://github.com/Jaypsmall/Jaypsmall/blob/d3ad85cba85a930b21b69a38225d8530effb15db/assets/android_engine1.jpg" alt="Mi Stack" width="100%">
   <img src="https://github.com/Jaypsmall/Jaypsmall/blob/main/assets/ezgif.com-gif-maker.gif" alt="Mi Banner Animado" width="100%">
-</p>
+    </td>
+</tr>
+</div>
 
-<!-- APP_SHOWCASE_START -->
-
-<table width="100%" align="center" cellspacing="5" cellpadding="0">
-<tr>
-<td width="50%" valign="top" align="center">
-<h2>😈 Dark Tools 😈</h2>
-<b>Root &nbsp;·&nbsp; Pentesting &nbsp;·&nbsp; Android</b>
-<br><br>
-<table align="center" cellspacing="4" cellpadding="0">
-<tr>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/CpuTemp">
-<img src="https://github.com/user-attachments/assets/bcc27085-68f8-4ca7-a8be-6dd9f012b0d2" width="80" alt="CpuTemp">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/DemoniWifi">
-<img src="https://github.com/user-attachments/assets/1a94e993-335b-4936-9f9b-bb73ad110eeb" width="80" alt="DemoniWifi">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/DemoniDraw">
-<img src="https://github.com/user-attachments/assets/9f968006-ca8a-4b38-a14c-6e0f83648873" width="80" alt="DemoniDraw">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/HexRootScan">
-<img src="https://github.com/user-attachments/assets/568500c5-b275-4a6f-b093-64393ac42241" width="80" alt="HexRootScan">
-</a>
-</td>
-</tr>
-<tr>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/HexRootFuzz">
-<img src="https://github.com/user-attachments/assets/c94de779-39c7-42eb-8fd1-ba91a167a966" width="80" alt="HexRootFuzz">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/Dimetu">
-<img src="https://github.com/user-attachments/assets/5e21897e-a29b-4009-a95e-535245b3765f" width="80" alt="Dimetu">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/DemoniTalk">
-<img src="https://github.com/user-attachments/assets/07ccac91-4721-437f-9f5f-ae2df7afe724" width="80" alt="DemoniTalk">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/ProVoiceChanger">
-<img src="https://github.com/user-attachments/assets/c61b7d28-b62e-4a05-9dc7-06ae67ff053a" width="80" alt="ProVoiceChanger">
-</a>
-</td>
-</tr>
-</table>
-</td>
-<td width="50%" valign="top" align="center">
-<h2>📱 General Apps 📱</h2>
-<b>Utilities &nbsp;·&nbsp; Accessibility &nbsp;·&nbsp; Science</b>
-<br><br>
-<table align="center" cellspacing="4" cellpadding="0">
-<tr>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/HexColor">
-<img src="https://github.com/user-attachments/assets/159fccf4-54e9-4161-8b7b-1419ee5f1462" width="80" alt="HexColor">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/HexCollage">
-<img src="https://github.com/user-attachments/assets/554fd31f-b793-427f-91e3-25f299ff0e24" width="80" alt="HexCollage">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/CyberVarilla">
-<img src="https://github.com/user-attachments/assets/4cc7e435-f27e-4a75-b926-af307f279453" width="80" alt="CyberVarilla">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/Daltonic-Assist-Pro">
-<img src="https://github.com/user-attachments/assets/250cd394-dc8a-4822-a81d-de03199ba262" width="80" alt="Daltonic-Assist-Pro">
-</a>
-</td>
-</tr>
-<tr>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/3Dscience">
-<img src="https://github.com/user-attachments/assets/a69b71ca-a59e-4f2c-a6a2-0061d5730e13" width="80" alt="3Dscience">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/Sniper">
-<img src="https://github.com/user-attachments/assets/850398c4-8f5c-468f-9def-4ae00152a953" width="80" alt="Sniper">
-</a>
-</td>
-<td align="center" style="border: 2px solid #FFD600; background-color: #030B12; padding: 6px; border-radius: 8px;">
-<a href="https://github.com/Jaypsmall/Resonantia">
-<img src="https://github.com/user-attachments/assets/713df46d-e48d-431e-b4d5-3bce9cbd1583" width="80" alt="Resonantia">
-</a>
-</td>
-<td align="center">&nbsp;</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-
-<!-- APP_SHOWCASE_END -->
-
-<!-- ====================================================== -->
+---
+<!-- ===================================================== -->
 <!--                    APP SHOWCASE                        -->
-<!-- ====================================================== -->
+<!-- ===================================================== -->
 
-<table width="100%" align="center" cellspacing="5" cellpadding="0">
-<tr>
 
-<!-- ====================================================== -->
+<!-- ===================================================== -->
 <!--                     DARK TOOLS                         -->
-<!-- ====================================================== -->
+<!-- ===================================================== -->
+
+# 😈 Dark Tools 😈 
 
 <td width="50%" valign="top" align="center">
 
-<h2>😈 Dark Tools 😈</h2>
-
-<b>Root &nbsp;·&nbsp; Pentesting &nbsp;·&nbsp; Android</b>
+### <b>Root &nbsp;·&nbsp; Pentesting &nbsp;·&nbsp; Android</b>
 
 <br>
 
-<table align="center" cellspacing="4" cellpadding="0">
+<table align="center" cellspacing="1" cellpadding="0">
 
 <tr>
 
 <td align="center"
-    style="border:2px solid:#6840B8; background:#030B12; padding:2px;">
+    style="border:2px solid:#6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/CpuTemp">
 <img src="https://github.com/user-attachments/assets/bcc27085-68f8-4ca7-a8be-6dd9f012b0d2"
-     width="80">
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/DemoniWifi">
-<img src="https://github.com/user-attachments/assets/1a94e993-335b-4936-9f9b-bb73ad110eeb"
-     width="80">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://github.com/Jaypsmall/ProVoiceChanger">
+<img src="https://github.com/user-attachments/assets/c61b7d28-b62e-4a05-9dc7-06ae67ff053a"
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/DemoniDraw">
-<img src="https://github.com/user-attachments/assets/9f968006-ca8a-4b38-a14c-6e0f83648873"
-     width="80">
+<img src="https://github.com/Jaypsmall/DemoniDraw/blob/2c1faeae33cdc6f58fd3192cc8ab75a093bc5b39/docs/assets/icon_demonidraw.png"
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/HexRootScan">
-<img src="https://github.com/user-attachments/assets/568500c5-b275-4a6f-b093-64393ac42241"
-     width="80">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://github.com/Jaypsmall/Dimetu">
+<img src="https://github.com/user-attachments/assets/5e21897e-a29b-4009-a95e-535245b3765f"
+     width="120">
 </a>
 </td>
 
@@ -170,34 +69,34 @@
 <tr>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/HexRootFuzz">
-<img src="https://github.com/user-attachments/assets/c94de779-39c7-42eb-8fd1-ba91a167a966"
-     width="80">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/HexRootFuzz">
+<img src="https://github.com/user-attachments/assets/681bfd3f-f3a9-484b-8706-bdff99c42ca8"
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/Dimetu">
-<img src="https://github.com/user-attachments/assets/5e21897e-a29b-4009-a95e-535245b3765f"
-     width="80">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/HexRootScan">
+<img src="https://github.com/user-attachments/assets/8394a0b6-b2cf-4004-a618-5dc9c68616a0"
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/DemoniTalk">
-<img src="https://github.com/user-attachments/assets/07ccac91-4721-437f-9f5f-ae2df7afe724"
-     width="80">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/DemoniTalk-Pro">
+<img src="https://github.com/Jaypsmall/DemoniTalk-Pro/blob/0daaef85f6f85f04af5b7b0b21ef008ead1f4622/assets/icon/BackgroundEraser_20261125_161213932.png"
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/ProVoiceChanger">
-<img src="https://github.com/user-attachments/assets/c61b7d28-b62e-4a05-9dc7-06ae67ff053a"
-     width="80">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/DemoniWifi">
+<img src="https://github.com/Jaypsmall/DemoniWifi/blob/5df619791a180fe461511613aae71aea05e7ac86/assets/icon_demoniwifi.png"
+     width="120">
 </a>
 </td>
 
@@ -210,55 +109,52 @@
 <!-- ====================================================== -->
 <!--                    APP SHOWCASE                        -->
 <!-- ====================================================== -->
-
-<table width="100%" align="center" cellspacing="5" cellpadding="0">
-<tr>
 
 <!-- ====================================================== -->
 <!--                    GENERAL APPS                        -->
 <!-- ====================================================== -->
 
+# 📱 General Apps 📱
+
 <td width="50%" valign="top" align="center">
 
-<h2>📱 General Apps 📱</h2>
-
-<b>Utilities &nbsp;·&nbsp; Accessibility &nbsp;·&nbsp; Science</b>
+### <b>Utilities &nbsp;·&nbsp; Accessibility &nbsp;·&nbsp; Science</b>
 
 <br>
 
-<table align="center" cellspacing="4" cellpadding="0">
+<table align="center" cellspacing="1" cellpadding="0">
 
 <tr>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/HexColor">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/HexColor">
 <img src="https://github.com/user-attachments/assets/159fccf4-54e9-4161-8b7b-1419ee5f1462"
-     width="80">
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/HexCollage">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://github.com/Jaypsmall/HexCollagePro">
 <img src="https://github.com/user-attachments/assets/554fd31f-b793-427f-91e3-25f299ff0e24"
-     width="80">
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/CyberVarilla">
 <img src="https://github.com/user-attachments/assets/4cc7e435-f27e-4a75-b926-af307f279453"
-     width="80">
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/Daltonic-Assist-Pro">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/Daltonic-Assist-Pro">
 <img src="https://github.com/user-attachments/assets/250cd394-dc8a-4822-a81d-de03199ba262"
-     width="80">
+     width="120">
 </a>
 </td>
 
@@ -267,41 +163,101 @@
 <tr>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/3Dscience">
 <img src="https://github.com/user-attachments/assets/a69b71ca-a59e-4f2c-a6a2-0061d5730e13"
-     width="80">
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
 <a href="https://github.com/Jaypsmall/Sniper">
 <img src="https://github.com/user-attachments/assets/850398c4-8f5c-468f-9def-4ae00152a953"
-     width="80">
+     width="120">
 </a>
 </td>
 
 <td align="center"
-    style="border:2px solid #6840B8; background:#030B12; padding:2px;">
-<a href="https://github.com/Jaypsmall/Resonantia">
+    style="border:2px solid #6840B8; background:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/Resonantia">
 <img src="https://github.com/user-attachments/assets/713df46d-e48d-431e-b4d5-3bce9cbd1583"
-     width="80">
+     width="120">
 </a>
 </td>
 
-<td align="center">
-&nbsp;
+<td align="center" 
+    style="border:2px solid #FFD600; background-color:#030B12; padding:0px;">
+<a href="https://jaypsmall.github.io/HexColor-Pro">
+<img src="https://github.com/user-attachments/assets/bf2cdfb2-9dcb-4763-97bd-9606d5a428e5" 
+    width="120">
 </td>
 
 </tr>
 
 </table>
 
+
+---
+
+# 🛸 System & Metric
+
+<div align="center">
+
+### 👾 CONTRIBUTION_GRID
+
+<table width="100%">
+
+<td align="center" style="background:#030B12; border:1px solid #FF8B3D; padding:0.5px;">
+<p align="center" style="border:0.5px solid #00B90C;">
+<img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/output/pacman-contribution-graph-dark.svg" 
+width="100%" 
+alt="Pacman Contribution Graph">
+</p>
+<p align="center">
+<img src="https://github-readme-stats-fast.vercel.app/api?username=Jaypsmall&theme=dark&bg_color=030B12&title_color=FFD600&text_color=93BFD6&icon_color=6840B8&border_color=70B9EC&ring=D93831&hide_border=false"
+width="100%"
+alt="GitHub Statistics">
+</p>
+<p align="center">
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jaypsmall&theme=dark&bg_color=030B12&title_color=FFD600&text_color=93BFD6&icon_color=8860C8&border_color=70B9EC&layout=compact&hide_border=false"
+width="100%"
+alt="Top Languages">
+</p>
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Jaypsmall&theme=dark&background=030B12&border=70B9EC&stroke=6840B8&ring=D93831&fire=FF8B3D&currStreakLabel=8860C8&sideLabels=8860C8&currStreakNum=93BFD6&sideNums=93BFD6&dates=FFD600&hide_border=false" width="100%" alt="GitHub Contribution Streak">
+</p>
+<p align="center" style="border:1px solid #00B90C;">
+<img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/main/output/contribs-dark.svg" 
+width="100%" 
+alt="GitHub Contribution 3DStreak">
+</p>
+<p align="center" bgcolor="#030B12" style="border:1px solid #70B9EC; background-color: #030B12; padding:6px;" cellspacing="6" cellpadding="6">
+  <a href="https://kotlinlang.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="60" alt="Kotlin" /></a> &nbsp;&nbsp;
+  <a href="https://flutter.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="60" alt="Flutter" /></a> &nbsp;&nbsp;
+  <a href="https://dart.dev" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" height="60" alt="Dart" /></a> &nbsp;&nbsp;
+  <a href="https://isocpp.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" height="60" alt="C++" /></a> &nbsp;&nbsp;
+  <a href="https://www.android.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="60" alt="Android" /></a> &nbsp;&nbsp;
+  <a><img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labR512.png" height="60" alt="Lab" /></a> &nbsp;&nbsp;
+  <a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" height="60" alt="Python" /></a> &nbsp;&nbsp;
+  <a href="https://www.rust-lang.org" target="_blank"><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="60" alt="Rust" /></a> &nbsp;&nbsp;
+  <a href="https://git-scm.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" height="60" alt="Git" /></a>
+</p>
+
+### 📡 CONNECT & SYSTEM INFO
+
+[![GitHub](https://img.shields.io/badge/GITHUB-030B12?style=flat&logo=github&logoColor=FFD600&labelColor=030B12)](https://github.com/Jaypsmall)
+[![Email](https://img.shields.io/badge/EMAIL-030B12?style=flat&logo=gmail&logoColor=FFD600&labelColor=030B12)](mailto:pekipekistani22@gmail.com)
+
+![ProfileViews](https://komarev.com/ghpvc/?username=Jaypsmall&style=flag&label=PROFILE+VIEWS&color=D93831&labelColor=FF6000)
+
 </td>
 
 </tr>
+
 </table>
+
+</div>
 
 ---
 
@@ -319,10 +275,16 @@
 
 <b>Android · Automation · Accessibility</b><br>
 
-Voice commands, macros and floating automation controls.<br><br>
+Comandos de voz, macros y controles de automatización flotantes.<br><br>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="20" alt="Flutter" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="20" alt="Kotlin" /><img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="20" alt="Rust" /> </code> <code>Accessibility</code> <code>Overlay</code><br><br>
+<a href="https://jaypsmall.github.io/DemoniTalk-Pro">
+<img src="https://github.com/Jaypsmall/DemoniTalk-Pro/blob/0daaef85f6f85f04af5b7b0b21ef008ead1f4622/assets/icon/BackgroundEraser_20261125_161213932.png"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="30" alt="Flutter" />&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="30" alt="Rust" /><br><br> 
+<code>Accessibility</code> <code>Overlay</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/DemoniTalk-Pro">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=FF8B3D">
 </a>
@@ -337,8 +299,13 @@ Voice commands, macros and floating automation controls.<br><br>
 
 Gesture commands, recognition and programmable automation.<br><br>
 
-<code>Kotlin</code> <code>Gestures</code> <code>Macros</code> <code>Overlay</code><br><br>
+<a href="https://jaypsmall.github.io/DemoniDraw">
+<img src="https://github.com/Jaypsmall/DemoniDraw/blob/2c1faeae33cdc6f58fd3192cc8ab75a093bc5b39/docs/assets/icon_demonidraw.png"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>Gestures</code> <code>Macros</code> <code>Overlay</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/DemoniDraw">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=FF8B3D">
 </a>
@@ -353,8 +320,13 @@ Gesture commands, recognition and programmable automation.<br><br>
 
 WiFi network analysis and wireless network utilities for Android.<br><br>
 
-<code>Kotlin</code> <code>WiFi</code> <code>Network</code> <code>Security</code><br><br>
+<a href="https://jaypsmall.github.io/DemoniWifi">
+<img src="https://github.com/Jaypsmall/DemoniWifi/blob/5df619791a180fe461511613aae71aea05e7ac86/assets/icon_demoniwifi.png"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>WiFi</code> <code>Network</code> <code>Security</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/DemoniWifi">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=FF8B3D">
 </a>
@@ -367,16 +339,25 @@ WiFi network analysis and wireless network utilities for Android.<br><br>
 
 <td width="25%" valign="top" align="center">
 
-<h2>🎨 HexColor</h2>
+<h2>🎨 HexColor Pro</h2>
 
 <b>Android · Camera · Color Science</b><br>
 
 Paleta, Rueda HSL, captura de cámara, armonías.<br><br>
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="20" alt="Flutter" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="20" alt="Kotlin" /> 
-<code>Camera</code> <code>Color</code><br><br>
+<a href="https://jaypsmall.github.io/HexColor">
+<img src="https://github.com/user-attachments/assets/159fccf4-54e9-4161-8b7b-1419ee5f1462"
+     width="100" />&nbsp; 
+</a>&nbsp; 
+<a href="https://jaypsmall.github.io/HexColor-Pro">
+  <img src="https://github.com/user-attachments/assets/bf2cdfb2-9dcb-4763-97bd-9606d5a428e5" 
+    width="100" />
+</a><br><br>
 
-<a href="https://github.com/Jaypsmall/HexColor">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="30" alt="Flutter" />&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <img src="https://rustacean.net/assets/rustacean-flat-happy.svg" height="30" alt="Rust" /><br><br> 
+<code>Camera</code> <code>Color</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
+<a href="https://github.com/Jaypsmall/HexColor-Pro">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-030B12?style=flat&logo=github&logoColor=FFD600">
 </a>
 
@@ -384,15 +365,20 @@ Paleta, Rueda HSL, captura de cámara, armonías.<br><br>
 
 <td width="25%" valign="top" align="center">
 
-<h2>🎨 HexCollage</h2>
+<h2>🎨 HexCollage Pro</h2>
 
 <b>Android · Collage · Color Science</b><br>
 
 Puedes crear tu propio Collage con tus fotos, te encantará.<br><br>
 
-<code>Kotlin</code> <code>Flutter</code> <code>Collage</code> <code>Color</code><br><br>
-
 <a href="https://github.com/Jaypsmall/HexCollage">
+<img src="https://github.com/user-attachments/assets/554fd31f-b793-427f-91e3-25f299ff0e24"
+     width="100">
+</a><br><br>
+
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="30" alt="Flutter" />&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>Collage</code> <code>Color</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
+<a href="https://github.com/Jaypsmall/HexCollagePro">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-030B12?style=flat&logo=github&logoColor=FFD600">
 </a>
 
@@ -406,8 +392,13 @@ Puedes crear tu propio Collage con tus fotos, te encantará.<br><br>
 
 Herramientas experimentales de puntería de precisión e interacción programable.<br><br>
 
-<code>Kotlin</code> <code>Automation</code> <code>Overlay</code> <code>Touch</code><br><br>
+<a href="https://github.com/Jaypsmall/Sniper">
+<img src="https://github.com/user-attachments/assets/850398c4-8f5c-468f-9def-4ae00152a953"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>Automation</code> <code>Overlay</code> <code>Touch</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/Sniper">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-030B12?style=flat&logo=github&logoColor=FFD600">
 </a>
@@ -420,14 +411,20 @@ Herramientas experimentales de puntería de precisión e interacción programabl
 
 <td width="25%" valign="top" align="center">
 
-<h2>🔓 HexRootScan</h2>
+<h2> HexRootScan <img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labA512.png" height="30" alt="Lab" /></h2>
 
 <b>Android · Pentesting · Network</b><br>
 
 Network reconnaissance and security toolkit for Android mobiles.<br><br>
 
-<code>Kotlin</code> <code>Nmap</code> <code>DNS</code> <code>Whois</code><br><br>
+<a href="https://jaypsmall.github.io/HexRootScan">
+<img src="https://github.com/user-attachments/assets/8394a0b6-b2cf-4004-a618-5dc9c68616a0"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labA512.png" height="30" alt="Lab" />&nbsp; <br><br>
+<code>Nmap</code> <code>DNS</code> <code>Whois</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/HexRootScan">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=3868D8">
 </a>
@@ -436,14 +433,19 @@ Network reconnaissance and security toolkit for Android mobiles.<br><br>
 
 <td width="25%" valign="top" align="center">
 
-<h2>🔧 HexRootFuzz</h2>
+<h2> HexRootFuzz <img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labR512.png" height="30" alt="Lab" /></h2>
 
 <b>Android · Pentesting · Fuzzing</b><br>
 
 Security testing and fuzzing utilities for Android environments.<br><br>
 
-<code>Kotlin</code> <code>Security</code> <code>Fuzzing</code> <code>Root</code><br><br>
+<a href="https://jaypsmall.github.io/HexRootFuzz">
+<img src="https://github.com/user-attachments/assets/681bfd3f-f3a9-484b-8706-bdff99c42ca8"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <img src="https://github.com/Jaypsmall/Jaypsmall/blob/e41fbcc471bda80eca5903650c7c3911fd84d981/assets/icon_labR512.png" height="30" alt="Lab" />&nbsp; <br><br><code>Security</code> <code>Fuzzing</code> <code>Root</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/HexRootFuzz">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=3868D8">
 </a>
@@ -458,8 +460,8 @@ Security testing and fuzzing utilities for Android environments.<br><br>
 
 CPU governor control, thermal monitoring and performance profiles.<br><br>
 
-<code>Kotlin</code> <code>Magisk</code> <code>KernelSU</code><br><br>
-
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>Magisk</code> <code>KernelSU</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/CpuTemp">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=38B8D8">
 </a>
@@ -472,14 +474,19 @@ CPU governor control, thermal monitoring and performance profiles.<br><br>
 
 <td width="25%" valign="top" align="center">
 
-<h2>👁️ DaltonicAssist</h2>
+<h2>👁️ DaltonicAssist Pro</h2>
 
 <b>Android · Accessibility · Vision</b><br>
 
 Accessibility-oriented visual assistance color perception tools.<br><br>
 
-<code>Kotlin</code> <code>Flutter</code> <code>Accessibility</code> <code>Vision</code><br><br>
+<a href="https://jaypsmall.github.io/Daltonic-Assist-Pro">
+<img src="https://github.com/Jaypsmall/Daltonic-Assist-Pro/blob/b56fb6515f4702a7e53bac9f0d16fee8aa6a20e2/assets/images/BackgroundEraser_20261125_163420999.png"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" height="30" alt="Flutter" />&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>Accessibility</code> <code>Vision</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/Daltonic-Assist-Pro">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-030B12?style=flat&logo=github&logoColor=green">
 </a>
@@ -494,8 +501,13 @@ Accessibility-oriented visual assistance color perception tools.<br><br>
 
 Busca tu frecuencia y alcanza tus objetivos.<br><br>
 
-<code>Kotlin</code> <code>Bienestar</code> <code>Salud</code><br><br>
+<a href="https://jaypsmall.github.io/Resonantia">
+<img src="https://github.com/user-attachments/assets/713df46d-e48d-431e-b4d5-3bce9cbd1583"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>Bienestar</code> <code>Salud</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/Resonantia">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-030B12?style=flat&logo=github&logoColor=38B8D8">
 </a>
@@ -508,10 +520,15 @@ Busca tu frecuencia y alcanza tus objetivos.<br><br>
 
 <b>Android · Science · 3D</b><br>
 
-Experimental scientific visualization, molecular and 3D exploration tools.<br><br>
+Herramientas de visualización científica experimental, exploración molecular y 3D.<br><br>
 
-<code>Kotlin</code> <code>3D</code> <code>Science</code><br><br>
+<a href="https://github.com/Jaypsmall/3Dscience">
+<img src="https://github.com/user-attachments/assets/a69b71ca-a59e-4f2c-a6a2-0061d5730e13"
+     width="100">
+</a><br><br>
 
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>3D</code> <code>Science</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/3Dscience">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-030B12?style=flat&logo=github&logoColor=6840B8">
 </a>
@@ -530,8 +547,8 @@ Experimental scientific visualization, molecular and 3D exploration tools.<br><b
 
 Apunta notas de tus cuentas de forma sencilla.<br><br>
 
-<code>Kotlin</code> <code>VoiceNotes</code> <code>Overlay</code><br><br>
-
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>VoiceNotes</code> <code>Overlay</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/CyberVarilla">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=FF8B3D">
 </a>
@@ -546,8 +563,8 @@ Apunta notas de tus cuentas de forma sencilla.<br><br>
 
 Aplicacion para ver cuando tu amigo recibe el mensaje.<br><br>
 
-<code>Kotlin</code> <code>Automation</code> <code>WhatsApp</code><br><br>
-
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <br><br><code>Automation</code> <code>WhatsApp</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/DimeTu">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=green">
 </a>
@@ -560,10 +577,10 @@ Aplicacion para ver cuando tu amigo recibe el mensaje.<br><br>
 
 <b>Android · Voice · Audio</b><br>
 
-Voice transformation and audio processing tools for Android.<br><br>
+Herramientas de transformación de voz y procesamiento de audio para Android.<br><br>
 
-<code>Kotlin</code> <code>Voice</code> <code>Audio</code> <code>TTS</code><br><br>
-
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" height="30" alt="Kotlin" />&nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" height="30" alt="Java" />&nbsp; <br><br><code>Voice</code> <code>Audio</code> <code>TTS</code><br><br>
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" height="30" alt="Android" /><br>
 <a href="https://github.com/Jaypsmall/ProVoiceChanger">
 <img src="https://img.shields.io/badge/VIEW_REPOSITORY-181717?style=flat&logo=github&logoColor=red">
 </a>
@@ -578,13 +595,13 @@ Voice transformation and audio processing tools for Android.<br><br>
 
 # 👨‍💻 About Me
 
-I'm an **Android Developer** focused on:
+Soy un **desarrollador Android** centrado en: 
 
-- 🔓 **Root & Android Internals**
-- 🛡️ **Cybersecurity & Pentesting**
-- 🤖 **Automation & Accessibility**
-- ⚙️ **System Performance & Optimization**
-- 🎓 **Experimental Software & Research**
+- 🔓 **Root e internos de Android** 
+- 🛡️ **Ciberseguridad y Pentesting** 
+- 🤖 **Automatización y Accesibilidad** 
+- ⚙️ **Rendimiento y optimización del sistema** 
+- 🎓 **Software experimental e investigación**
 
 Desarrollo herramientas que interactúan directamente con sistemas Android y Linux, explorando desde la gestión de la CPU y el control térmico hasta la automatización, el procesamiento de audio, la investigación en seguridad y los algoritmos experimentales.
 
@@ -644,9 +661,9 @@ Desarrollo herramientas que interactúan directamente con sistemas Android y Lin
 
 **Asymmetric Flow & Geometric Absorption Framework**
 
-Experimental mathematical framework focused on studying dynamic redistribution processes in multi-variable systems through computational simulation.
+Marco matemático experimental centrado en el estudio de procesos de redistribución dinámica en sistemas multivariables mediante simulación computacional. 
 
-The project explores how interacting variables evolve through asymmetric transitions, geometric progression, and state redistribution.
+El proyecto explora cómo evolucionan las variables interactuantes mediante transiciones asimétricas, progresión geométrica y redistribución de estados.
 
 ## Reference Implementation
 
@@ -656,14 +673,14 @@ The project explores how interacting variables evolve through asymmetric transit
 
 Primera implementación computacional desarrollada para estudiar experimentalmente los principios de la Teoría del Flujo Asimétrico. 
 
-**Features**
+**Características**   
 
-- 📊 Mathematical state simulation
-- 🔬 Statistical analysis
-- 🔄 Dynamic variable redistribution
-- 📈 Geometric progression modelling
-- 🎲 Monte Carlo experimentation
-- 🌀 Computational analysis
+- 📊 Simulación de estados matemáticos
+- 🔬 Análisis estadístico
+- 🔄 Redistribución dinámica de variables
+- 📈 Modelado de progresión geométrica
+- 🎲 Experimentación con Montecarlo
+- 🌀 Análisis computacional 
 
 **Stack**
 
@@ -692,63 +709,6 @@ Repository:
 
 ---
 
-# 🛸 System & Metric
-
-<div align="center">
-
-### 👾 CONTRIBUTION_GRID
-
-<table width="100%">
-
-<tr>
-
-<td align="center" style="background:#030B12; border:2px solid #6840B8; padding:2px;">
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/output/pacman-contribution-graph-dark.svg" 
-width="100%" 
-alt="Pacman Contribution Graph">
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats-fast.vercel.app/api?username=Jaypsmall&theme=dark&bg_color=030B12&title_color=FFD600&text_color=93BFD6&icon_color=6840B8&border_color=8860C8&ring=D93831&hide_border=false"
-width="100%"
-alt="GitHub Statistics">
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Jaypsmall&theme=dark&bg_color=030B12&title_color=FFD600&text_color=93BFD6&icon_color=8860C8&border_color=D93831&layout=compact&hide_border=false"
-width="100%"
-alt="Top Languages">
-</p>
-
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=Jaypsmall&theme=dark&background=030B12&border=8860C8&stroke=6840B8&ring=D93831&fire=FF8B3D&currStreakLabel=8860C8&sideLabels=8860C8&currStreakNum=93BFD6&sideNums=93BFD6&dates=FFD600&hide_border=false" width="100%" alt="GitHub Contribution Streak">
-</p>
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/Jaypsmall/Jaypsmall/main/output/contribs-dark.svg" 
-width="100%" 
-alt="GitHub Contribution 3DStreak">
-</p>
-
-### 📡 CONNECT & SYSTEM INFO
-
-[![GitHub](https://img.shields.io/badge/GITHUB-030B12?style=flat&logo=github&logoColor=FFD600&labelColor=030B12)](https://github.com/Jaypsmall)
-[![Email](https://img.shields.io/badge/EMAIL-030B12?style=flat&logo=gmail&logoColor=FFD600&labelColor=030B12)](mailto:pekipekistani22@gmail.com)
-
-![ProfileViews](https://komarev.com/ghpvc/?username=Jaypsmall&style=flag&label=PROFILE+VIEWS&color=D93831&labelColor=FF6000)
-
-</td>
-
-</tr>
-
-</table>
-
-</div>
-
----
-
 <div align="center">
 
 ### ⭐ Desarrollador de Android de código abierto ⭐
@@ -758,6 +718,3 @@ alt="GitHub Contribution 3DStreak">
 *Hecho con 💛 para la comunidad de Android y ciberseguridad.*
 
 </div>
-
----
-
